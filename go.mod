@@ -3,9 +3,9 @@ module github.com/polymatx/dibs
 go 1.26.0
 
 require (
-	github.com/bmatcuk/doublestar/v4 v4.10.2
-	github.com/modelcontextprotocol/go-sdk v1.8.0
-	golang.org/x/sys v0.48.0
+	github.com/bmatcuk/doublestar/v4 v4.10.7
+	github.com/modelcontextprotocol/go-sdk v1.9.0
+	golang.org/x/sys v0.50.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
